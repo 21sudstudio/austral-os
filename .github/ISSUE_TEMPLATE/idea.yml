@@ -1,0 +1,11 @@
+name: An idea
+description: Something you would like Austral OS or a tool to do.
+labels: [idea]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: What would you like, and why? English or French.
+    validations:
+      required: true

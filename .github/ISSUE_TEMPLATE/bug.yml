@@ -1,0 +1,40 @@
+name: Something does not work
+description: A problem on the console or with a tool.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for taking the time! English or French, as you like.
+  - type: input
+    id: version
+    attributes:
+      label: Austral OS version
+      description: System › Account › About (or the tool and its version)
+      placeholder: "Austral OS 0.3 / AUSTRAL USB CREATOR 1.1"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, what you saw instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to see it again
+      description: The steps, if you know them.
+      placeholder: |
+        1. Go to ...
+        2. Press ...
+  - type: textarea
+    id: pictures
+    attributes:
+      label: Photos or screenshots
+      description: A photo of the screen helps a lot. Drop it here.
+  - type: input
+    id: controller
+    attributes:
+      label: Controller (if it matters)
+      placeholder: "Atari Modern, Classic, Xbox, 8BitDo..."
